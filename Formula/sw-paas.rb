@@ -6,21 +6,21 @@ require_relative "lib/custom_download_strategies"
 class SwPaas < Formula
   desc ""
   homepage ""
-  version "0.0.71"
+  version "0.0.72"
   license "Closed Source"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/shopware/paas-cli/releases/download/0.0.71/sw-paas_Darwin_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "9c11ba4b6ca567f1628361da2c8d9d8d3d24e0a1320ce3a5480f86a4d3ea142b"
+      url "https://github.com/shopware/paas-cli/releases/download/0.0.72/sw-paas_Darwin_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "d87fb1560929e661bc1e2bd5fd64ca73524a0db36e40f4265255f4e9160fa11d"
 
       define_method(:install) do
         bin.install "sw-paas"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shopware/paas-cli/releases/download/0.0.71/sw-paas_Darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "d63d6ac4291be5a91df1d0b6bb2bff07653e306e6bf69757a463f4f7222f61d8"
+      url "https://github.com/shopware/paas-cli/releases/download/0.0.72/sw-paas_Darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "71bd33d358ceee322e598331fdd45df769508127d7a4a3f15b1788cdc7d8dd6e"
 
       define_method(:install) do
         bin.install "sw-paas"
@@ -30,15 +30,15 @@ class SwPaas < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shopware/paas-cli/releases/download/0.0.71/sw-paas_Linux_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "679c162dc75edf031a41d766d8716b829af9388a6525237fcacc161613c5b446"
+      url "https://github.com/shopware/paas-cli/releases/download/0.0.72/sw-paas_Linux_x86_64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "6f0cc412bd42bdd016482f9bb92f2f9ef855be758f186b917a20f2aaa739432a"
       define_method(:install) do
         bin.install "sw-paas"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shopware/paas-cli/releases/download/0.0.71/sw-paas_Linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "fd05f2cc4cff6134185520702a6fa3717bdb22371468f831a10440a11eddf7f2"
+      url "https://github.com/shopware/paas-cli/releases/download/0.0.72/sw-paas_Linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "4bf59615b211bf795a1ed53642267b27f2c9fcab5d8fa802add84bbb3327eaee"
       define_method(:install) do
         bin.install "sw-paas"
       end
